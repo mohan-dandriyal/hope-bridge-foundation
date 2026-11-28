@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-heading: var(--font-playfair);
+  --font-body: var(--font-jakarta);
+  --color-hope-ink: #202321;
+  --color-hope-muted: #48574f;
+  --color-hope-green: #075e50;
+  --color-hope-yellow: #ffdc35;
+  --color-hope-surface: #f2f5f3;
+}
+
+body {
+  font-family: var(--font-jakarta), sans-serif;
+  color: var(--color-hope-ink);
+}
+
+html {
+  scroll-padding-top: calc(4rem + 1px);
+}
+
+@media (width < 64rem) {
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  html:has(#header-menu-toggle[aria-expanded="true"]) {
+    overflow: hidden;
+  }
+}
+
+h1, h2 {
+  font-family: var(--font-playfair), serif;
+}
+
+.hero-infinite-swiper .swiper-wrapper {
+  transition-timing-function: linear;
+}

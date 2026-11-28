@@ -1,0 +1,605 @@
+{
+    "common": {
+        "globalUI": {
+            "loadingText": "Loading HopeBridge Foundation",
+            "notFoundText": "Page not found"
+        },
+        "Footer": {
+            "brandTitle": "HopeBridge Foundation",
+            "logo": "/main logo/logo.png",
+            "logoAlt": "HopeBridge Foundation Logo",
+            "backgroundImage": "/other/community-volunteers.webp",
+            "description": "Together, we bring hope, education, healthcare and essential support to communities in need, creating a brighter and more compassionate future.",
+            "quickLinksTitle": "Quick Links",
+            "quickLinks": [
+                {
+                    "id": "nl-home",
+                    "label": "Home",
+                    "url": "#home"
+                },
+                {
+                    "id": "nl-about",
+                    "label": "About Us",
+                    "url": "#about"
+                },
+                {
+                    "id": "nl-services",
+                    "label": "Services",
+                    "url": "#services"
+                },
+                {
+                    "id": "nl-testimonials",
+                    "label": "Testimonials",
+                    "url": "#testimonials"
+                },
+                {
+                    "id": "nl-gallery",
+                    "label": "Gallery",
+                    "url": "#gallery"
+                },
+                {
+                    "id": "nl-faq",
+                    "label": "FAQ",
+                    "url": "#faq"
+                },
+                {
+                    "id": "nl-contact",
+                    "label": "Contact Us",
+                    "url": "#contact"
+                }
+            ],
+            "contactTitle": "Contact Details",
+            "contactDetails": [
+                {
+                    "id": "address",
+                    "icon": "map-pin",
+                    "label": "Our Location",
+                    "value": "3170 Rosewood Lane Unit 200, Beverly Hills, CA 90210,",
+                    "href": ""
+                },
+                {
+                    "id": "phone",
+                    "icon": "phone",
+                    "label": "Phone Number",
+                    "value": "+1 00000 00000",
+                    "href": ""
+                },
+                {
+                    "id": "email",
+                    "icon": "mail",
+                    "label": "Email Address",
+                    "value": "info@xyz.com",
+                    "href": ""
+                }
+            ],
+            "socialTitle": "Follow Us",
+            "socialDescription": "Stay connected with our journey of kindness, compassion and community transformation.",
+            "socialLinks": [
+                {
+                    "id": "facebook",
+                    "label": "Facebook",
+                    "icon": "FaFacebookF",
+                    "url": "www.facebook.com"
+                },
+                {
+                    "id": "instagram",
+                    "label": "Instagram",
+                    "icon": "FaInstagram",
+                    "url": "www.instagram.com"
+                },
+                {
+                    "id": "linkedin",
+                    "label": "LinkedIn",
+                    "icon": "FaLinkedinIn",
+                    "url": "www.linkedin.com"
+                },
+                {
+                    "id": "youtube",
+                    "label": "YouTube",
+                    "icon": "FaYoutube",
+                    "url": "www.youtube.com"
+                }
+            ],
+            "copyright": "HopeBridge Foundation. All Rights Reserved. Powered by Lestow.",
+            "scrollTop": {
+                "label": "Back to Top",
+                "icon": "arrow-up"
+            }
+        }
+    },
+    "categories": {
+        "HopeBridge": {
+            "sections": {
+                "Header": {
+                    "variants": {
+                        "HopeBridgeHeader": {
+                            "logo": "/main logo/logo.png",
+                            "brandName": "HopeBridge",
+                            "brandSuffix": "Foundation",
+                            "navLinks": [
+                                {
+                                    "id": "nl-home",
+                                    "label": "Home",
+                                    "url": "#home"
+                                },
+                                {
+                                    "id": "nl-about",
+                                    "label": "About Us",
+                                    "url": "#about"
+                                },
+                                {
+                                    "id": "nl-services",
+                                    "label": "Services",
+                                    "url": "#services"
+                                },
+                                {
+                                    "id": "nl-testimonials",
+                                    "label": "Testimonials",
+                                    "url": "#testimonials"
+                                },
+                                {
+                                    "id": "nl-gallery",
+                                    "label": "Gallery",
+                                    "url": "#gallery"
+                                },
+                                {
+                                    "id": "nl-faq",
+                                    "label": "FAQ",
+                                    "url": "#faq"
+                                },
+                                {
+                                    "id": "nl-contact",
+                                    "label": "Contact Us",
+                                    "url": "#contact"
+                                }
+                            ],
+                            "donateButton": {
+                                "text": "Donate Now",
+                                "url": "#contact"
+                            }
+                        }
+                    }
+                },
+                "Hero": {
+                    "variants": {
+                        "HopeBridgeHero": {
+                            "subtitle": "Every act of kindness matters",
+                            "title1": "GIVE HELP.",
+                            "title2": "BUILD HOPE.",
+                            "highlight": "HOPE.",
+                            "description": "We provide food, education, healthcare and hope to communities in need. Together, we can make a meaningful difference.",
+                            "button": {
+                                "label": "Donate Now",
+                                "href": "#donate"
+                            },
+                            "settings": {
+                                "speed": 4500,
+                                "spaceBetween": 14,
+                                "slidesPerView": 2,
+                                "loop": true
+                            },
+                            "sliderColumns": [
+                                {
+                                    "id": "column-1",
+                                    "reverseDirection": false,
+                                    "images": [
+                                        {
+                                            "id": "meals",
+                                            "image": "/other/community-meals.webp",
+                                            "alt": "Volunteers serving meals from a community kitchen"
+                                        },
+                                        {
+                                            "id": "education",
+                                            "image": "/other/classroom-learning.webp",
+                                            "alt": "Students reading together with their teacher"
+                                        },
+                                        {
+                                            "id": "health",
+                                            "image": "/other/health-outreach.webp",
+                                            "alt": "A nurse checking blood pressure during an outreach visit"
+                                        }
+                                    ]
+                                },
+                                {
+                                    "id": "column-2",
+                                    "reverseDirection": true,
+                                    "images": [
+                                        {
+                                            "id": "volunteers",
+                                            "image": "/other/volunteers-packing.webp",
+                                            "alt": "Volunteers packing groceries together"
+                                        },
+                                        {
+                                            "id": "community",
+                                            "image": "/other/community-volunteers.webp",
+                                            "alt": "Neighbors and volunteers gathering at a community center"
+                                        },
+                                        {
+                                            "id": "sharing",
+                                            "image": "/other/sharing-food.webp",
+                                            "alt": "Hands passing a bowl of fresh vegetables at a meal"
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                "AboutUs": {
+                    "variants": {
+                        "HopeBridgeAbout": {
+                            "subtitle": "About",
+                            "title1": "Practical help.",
+                            "title2": "Lasting hope.",
+                            "description1": "Our mission is to support those in need through education, food distribution, healthcare and sustainable community development.",
+                            "description2": "Together with our volunteers and generous supporters, we work to create meaningful opportunities and build a brighter future for every community.",
+                            "imageMain": "/other/volunteers-packing.webp",
+                            "imageSmall": "/other/community-volunteers.webp",
+                            "imageVolunteer": "/other/community-volunteers.webp",
+                            "tabs": [
+                                {
+                                    "id": "mission",
+                                    "label": "Our Mission",
+                                    "description": "Our mission is to support people in need through education, nutritious food, clean water and sustainable development initiatives.",
+                                    "highlight": "Our Mission Is To Support People In Need Through Meaningful Charity Initiatives.",
+                                    "points": [
+                                        "Providing nutritious food to vulnerable families.",
+                                        "Supporting education and healthcare initiatives.",
+                                        "Working directly with underserved communities."
+                                    ]
+                                },
+                                {
+                                    "id": "vision",
+                                    "label": "Our Vision",
+                                    "description": "We envision a world where every individual has access to basic necessities, equal opportunities and the resources to live with dignity.",
+                                    "highlight": "Building A Better Tomorrow Through Compassion And Collective Action.",
+                                    "points": [
+                                        "Creating equal opportunities for every child.",
+                                        "Building stronger and healthier communities.",
+                                        "Promoting sustainable social development."
+                                    ]
+                                },
+                                {
+                                    "id": "support",
+                                    "label": "Our Support",
+                                    "description": "With the support of our donors, volunteers and community partners, we deliver meaningful assistance to people facing difficult circumstances.",
+                                    "highlight": "Together We Can Make A Lasting Difference In People's Lives.",
+                                    "points": [
+                                        "Encouraging donations and community participation.",
+                                        "Connecting passionate volunteers with meaningful causes.",
+                                        "Delivering essential resources to families in need."
+                                    ]
+                                }
+                            ]
+                        }
+                    }
+                },
+                "Services": {
+                    "subtitle": "Our Services",
+                    "title": "Making A Difference Through Our Services",
+                    "description": "Together, we provide essential support and create meaningful opportunities for communities in need.",
+                    "items": [
+                        {
+                            "id": "medical",
+                            "category": "Medical",
+                            "title": "Healing Lives Through Medical Care",
+                            "image": "/other/health-outreach.webp",
+                            "alt": "A nurse checking blood pressure during a community outreach visit",
+                            "description": "Helping vulnerable communities access quality medical care and essential treatments."
+                        },
+                        {
+                            "id": "meals",
+                            "category": "Food",
+                            "title": "Support Our Food Charity Program",
+                            "image": "/other/community-meals.webp",
+                            "alt": "Volunteers distributing nutritious meals to families",
+                            "description": "Providing nutritious meals and fighting hunger among children and families."
+                        },
+                        {
+                            "id": "health",
+                            "category": "Health",
+                            "title": "Every Life Matters, Every Child Deserves Care",
+                            "image": "/other/health-outreach.webp",
+                            "alt": "A community member receiving a blood pressure screening",
+                            "description": "Improving community well-being through preventive healthcare and essential support."
+                        },
+                        {
+                            "id": "education",
+                            "category": "Education",
+                            "title": "Empowering Children Through Education",
+                            "image": "/other/classroom-learning.webp",
+                            "alt": "Children learning together in a community classroom",
+                            "description": "Creating brighter futures through quality education and learning opportunities."
+                        }
+                    ]
+                },
+                "WhatWeDo": {
+                    "subtitle": "Why Choose Us",
+                    "title": "Give Every Child a Fair Chance in",
+                    "highlight": "Life",
+                    "description": "We are committed to creating real and lasting change through transparency, community involvement, and a strong focus on people's well-being.",
+                    "photo": {
+                        "id": "children",
+                        "title": "Creating Brighter Futures",
+                        "image": "/other/why-choose-us.webp",
+                        "alt": "A volunteer and two children drawing together at a neighborhood learning center",
+                        "description": "Empowering children with hope, happiness and equal opportunities."
+                    },
+                    "points": [
+                        {
+                            "id": "p1",
+                            "title": "People-Centric Approach"
+                        },
+                        {
+                            "id": "p2",
+                            "title": "Transparency & Trust"
+                        },
+                        {
+                            "id": "p3",
+                            "title": "Sustainable Initiatives"
+                        }
+                    ]
+                },
+                "Testimonials": {
+                    "subtitle": "Our Testimonials",
+                    "title": "Kind Words From",
+                    "highlight": "Our Community",
+                    "description": "Discover the stories of compassion, hope and positive change shared by our volunteers, supporters and community members.",
+                    "photo": {
+                        "id": "community",
+                        "title": "Together We Make a Difference",
+                        "image": "/other/community-volunteers.webp",
+                        "alt": "Volunteers working together to support local communities",
+                        "description": "Bringing people together to create meaningful and lasting change."
+                    },
+                    "settings": {
+                        "autoplay": true,
+                        "interval": 5000,
+                        "speed": 800,
+                        "loop": true
+                    },
+                    "items": [
+                        {
+                            "id": "t1",
+                            "name": "Priya Sharma",
+                            "designation": "Community Volunteer",
+                            "image": "/other/profile-4.jpg",
+                            "rating": 5,
+                            "description": "Being part of this organization has been a truly rewarding experience. Their dedication to supporting children and vulnerable families is inspiring. Every initiative reflects genuine compassion and a commitment to creating a brighter future."
+                        },
+                        {
+                            "id": "t2",
+                            "name": "Rahul Verma",
+                            "designation": "Regular Donor",
+                            "image": "/other/profile-2.jpg",
+                            "rating": 5,
+                            "description": "What I appreciate most is their commitment to transparency and meaningful impact. Knowing that my contributions help provide education, healthcare and nutritious meals gives me a wonderful sense of purpose."
+                        },
+                        {
+                            "id": "t3",
+                            "name": "Anjali Singh",
+                            "designation": "Social Worker",
+                            "image": "/other/profile-1.jpg",
+                            "rating": 5,
+                            "description": "The team works with incredible dedication and kindness. Their community programs bring hope to families and create opportunities for children to learn, grow and build a better future."
+                        },
+                        {
+                            "id": "t4",
+                            "name": "Amit Kumar",
+                            "designation": "Community Partner",
+                            "image": "/other/profile-3.jpg",
+                            "rating": 5,
+                            "description": "Working alongside this foundation has shown me the power of collective action. Their thoughtful approach to community development makes every initiative meaningful, sustainable and focused on people's real needs."
+                        },
+                        {
+                            "id": "t5",
+                            "name": "Neha Gupta",
+                            "designation": "Education Volunteer",
+                           "image": "/other/profile-5.jpg",
+                            "rating": 5,
+                            "description": "Seeing children smile, learn and gain confidence is an unforgettable experience. This organization creates meaningful opportunities for volunteers to contribute their time and skills towards a better tomorrow."
+                        }
+                    ]
+                },
+                "Gallery": {
+                    "subtitle": "Our Gallery",
+                    "title": "Community Care",
+                    "highlight": "Around the World",
+                    "description": "Illustrative scenes of education, healthcare, and community support from outside India.",
+                    "items": [
+                        {
+                            "id": "children",
+                            "title": "Creating Brighter Futures",
+                            "image": "/other/gallery-school-kenya.webp",
+                            "alt": "A schoolgirl holding books in a Kenyan school courtyard",
+                            "description": "Empowering children through education and equal opportunities.",
+                            "featured": true
+                        },
+                        {
+                            "id": "health",
+                            "title": "Community Healthcare",
+                            "image": "/other/gallery-clinic-kenya.webp",
+                            "alt": "A nurse examining a child at a community clinic in Kenya",
+                            "description": "Bringing essential healthcare services closer to communities.",
+                            "featured": false
+                        },
+                        {
+                            "id": "happiness",
+                            "title": "Spreading Happiness",
+                            "image": "/other/gallery-children-brazil.webp",
+                            "alt": "Children laughing together at an outdoor neighborhood program in Brazil",
+                            "description": "Creating safe and supportive environments where children can thrive.",
+                            "featured": false
+                        },
+                        {
+                            "id": "donation",
+                            "title": "Supporting Families",
+                            "image": "/other/gallery-family-support-mexico.webp",
+                            "alt": "A volunteer handing groceries to an older woman at a community center in Mexico",
+                            "description": "Providing essential resources to families and individuals in need.",
+                            "featured": false
+                        },
+                        {
+                            "id": "environment",
+                            "title": "Growing a Greener Future",
+                            "image": "/other/gallery-tree-planting-ghana.webp",
+                            "alt": "Schoolchildren planting a sapling together in Ghana",
+                            "description": "Encouraging environmental awareness and sustainable community development.",
+                            "featured": false
+                        },
+                        {
+                            "id": "community",
+                            "title": "Care and Compassion",
+                            "image": "/other/gallery-community-relief-jordan.webp",
+                            "alt": "A volunteer handing a folded blanket to an older man at a relief center in Jordan",
+                            "description": "Supporting vulnerable individuals with dignity, kindness and compassion.",
+                            "featured": false
+                        },
+                        {
+                            "id": "education",
+                            "title": "Learning Without Limits",
+                            "image": "/other/gallery-classroom-philippines.webp",
+                            "alt": "Students working together at a classroom table in the Philippines",
+                            "description": "Helping children build brighter futures through meaningful learning opportunities.",
+                            "featured": false
+                        }
+                    ]
+                },
+                "Faq": {
+                    "subtitle": "Frequently Asked Questions",
+                    "title": "Have Questions?",
+                    "highlight": "We Have Answers.",
+                    "description": "Learn more about our mission, charitable initiatives and how you can contribute to creating a brighter future for communities in need.",
+                    "image": {
+                        "src": "/other/faq-community.webp",
+                        "alt": "A volunteer listening to a neighbor at a community center",
+                        "title": "Together We Can Make a Difference",
+                        "description": "Every small act of kindness brings hope and happiness."
+                    },
+                    "button": {
+                        "label": "Contact Us",
+                        "href": "#contact"
+                    },
+                    "items": [
+                        {
+                            "id": "faq-1",
+                            "question": "How can I support your organization?",
+                            "answer": "You can support our organization by donating funds, contributing essential supplies, volunteering your time or participating in community initiatives. Every contribution helps us work towards a better future."
+                        },
+                        {
+                            "id": "faq-2",
+                            "question": "How can I become a volunteer?",
+                            "answer": "You can contact our team through the contact form to express your interest in volunteering. We can help you explore available opportunities based on your skills, interests and availability."
+                        },
+                        {
+                            "id": "faq-3",
+                            "question": "What causes does your organization support?",
+                            "answer": "Our initiatives focus on child education, food assistance, community healthcare and supporting vulnerable families through meaningful and sustainable development programs."
+                        },
+                        {
+                            "id": "faq-4",
+                            "question": "How are my donations used?",
+                            "answer": "Donations help support our charitable programs, essential supplies and the resources required to deliver community initiatives. Contact our team to learn more about how contributions are allocated."
+                        },
+                        {
+                            "id": "faq-5",
+                            "question": "Can businesses partner with your organization?",
+                            "answer": "Businesses and organizations can contact us to explore community partnerships, sponsorship opportunities, employee volunteering and collaborative social responsibility initiatives."
+                        },
+                        {
+                            "id": "faq-6",
+                            "question": "How can I stay updated about your activities?",
+                            "answer": "You can explore our website, follow our social media channels or contact our team to learn about upcoming events, charitable campaigns and volunteering opportunities."
+                        }
+                    ]
+                },
+                "Contact": {
+                    "subtitle": "Get In Touch",
+                    "title": "Let's Work Together",
+                    "highlight": "For A Better Tomorrow",
+                    "description": "Have a question, want to volunteer, or wish to support our mission? We would love to hear from you.",
+                    "contactDetails": {
+                        "title": "Contact Information",
+                        "description": "Connect with our team and discover how we can make a meaningful difference together.",
+                        "items": [
+                            {
+                                "id": "address",
+                                "icon": "map-pin",
+                                "label": "Our Location",
+                                "value": "3170 Rosewood Lane Unit 200, Beverly Hills, CA 90210,",
+                                "href": ""
+                            },
+                            {
+                                "id": "phone",
+                                "icon": "phone",
+                                "label": "Call Us",
+                                "value": "+1 00000 00000",
+                                "href": ""
+                            },
+                            {
+                                "id": "email",
+                                "icon": "mail",
+                                "label": "Email Address",
+                                "value": "info@xyz.com",
+                                "href": ""
+                            }
+                        ]
+                    },
+                    "options": [
+                        {
+                            "id": "donate",
+                            "title": "Make a Donation",
+                            "description": "Support our food, education and healthcare initiatives."
+                        },
+                        {
+                            "id": "volunteer",
+                            "title": "Become a Volunteer",
+                            "description": "Contribute your time and skills to meaningful community programs."
+                        },
+                        {
+                            "id": "partner",
+                            "title": "Become a Partner",
+                            "description": "Collaborate with us to create sustainable community development."
+                        },
+                        {
+                            "id": "general",
+                            "title": "General Enquiry",
+                            "description": "Connect with our team for more information."
+                        }
+                    ],
+                    "form": {
+                        "title": "Send Us A Message",
+                        "description": "Fill out the form below and our team will get in touch with you.",
+                        "fields": {
+                            "name": {
+                                "label": "Full Name",
+                                "placeholder": "Enter your name"
+                            },
+                            "email": {
+                                "label": "Email Address",
+                                "placeholder": "Enter your email"
+                            },
+                            "phone": {
+                                "label": "Phone Number",
+                                "placeholder": "Enter your phone number"
+                            },
+                            "subject": {
+                                "label": "Interested In",
+                                "placeholder": "Select your interest"
+                            },
+                            "message": {
+                                "label": "Your Message",
+                                "placeholder": "Write your message here..."
+                            }
+                        },
+                        "button": "Send Message",
+                        "loadingText": "Sending Message...",
+                        "successMessage": "Thank you for contacting us. Our team will get back to you soon.",
+                        "errorMessage": "Unable to send your message. Please try again.",
+                        "endpoint": "/api/contact"
+                    }
+                }
+            }
+        }
+    }
+}
