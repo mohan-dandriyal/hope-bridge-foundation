@@ -8,7 +8,7 @@
             "brandTitle": "HopeBridge Foundation",
             "logo": "/main logo/logo.png",
             "logoAlt": "HopeBridge Foundation Logo",
-            "backgroundImage": "/other/community-volunteers.webp",
+            "backgroundImage": "/other/community-volunteers-brazil.webp",
             "description": "Together, we bring hope, education, healthcare and essential support to communities in need, creating a brighter and more compassionate future.",
             "quickLinksTitle": "Quick Links",
             "quickLinks": [
@@ -185,17 +185,17 @@
                                     "images": [
                                         {
                                             "id": "meals",
-                                            "image": "/other/community-meals.webp",
+                                            "image": "/other/community-meals-peru.webp",
                                             "alt": "Volunteers serving meals from a community kitchen"
                                         },
                                         {
                                             "id": "education",
-                                            "image": "/other/classroom-learning.webp",
+                                            "image": "/other/classroom-learning-philippines.webp",
                                             "alt": "Students reading together with their teacher"
                                         },
                                         {
                                             "id": "health",
-                                            "image": "/other/health-outreach.webp",
+                                            "image": "/other/health-outreach-kenya.webp",
                                             "alt": "A nurse checking blood pressure during an outreach visit"
                                         }
                                     ]
@@ -206,17 +206,17 @@
                                     "images": [
                                         {
                                             "id": "volunteers",
-                                            "image": "/other/volunteers-packing.webp",
+                                            "image": "/other/volunteers-packing-mexico.webp",
                                             "alt": "Volunteers packing groceries together"
                                         },
                                         {
                                             "id": "community",
-                                            "image": "/other/community-volunteers.webp",
+                                            "image": "/other/community-volunteers-brazil.webp",
                                             "alt": "Neighbors and volunteers gathering at a community center"
                                         },
                                         {
                                             "id": "sharing",
-                                            "image": "/other/sharing-food.webp",
+                                            "image": "/other/sharing-food-jordan.webp",
                                             "alt": "Hands passing a bowl of fresh vegetables at a meal"
                                         }
                                     ]
@@ -233,9 +233,10 @@
                             "title2": "Lasting hope.",
                             "description1": "Our mission is to support those in need through education, food distribution, healthcare and sustainable community development.",
                             "description2": "Together with our volunteers and generous supporters, we work to create meaningful opportunities and build a brighter future for every community.",
-                            "imageMain": "/other/volunteers-packing.webp",
-                            "imageSmall": "/other/community-volunteers.webp",
-                            "imageVolunteer": "/other/community-volunteers.webp",
+                            "imageMain": "/other/gallery-family-support-mexico.webp",
+                            "imageMainAlt": "A volunteer handing groceries to an older woman at a community center in Mexico",
+                            "imageSmall": "/other/community-volunteers-brazil.webp",
+                            "imageVolunteer": "/other/community-volunteers-brazil.webp",
                             "tabs": [
                                 {
                                     "id": "mission",
@@ -283,15 +284,15 @@
                             "id": "medical",
                             "category": "Medical",
                             "title": "Healing Lives Through Medical Care",
-                            "image": "/other/health-outreach.webp",
-                            "alt": "A nurse checking blood pressure during a community outreach visit",
+                            "image": "/other/gallery-clinic-kenya.webp",
+                            "alt": "A nurse examining a child at a community clinic in Kenya",
                             "description": "Helping vulnerable communities access quality medical care and essential treatments."
                         },
                         {
                             "id": "meals",
                             "category": "Food",
                             "title": "Support Our Food Charity Program",
-                            "image": "/other/community-meals.webp",
+                            "image": "/other/community-meals-peru.webp",
                             "alt": "Volunteers distributing nutritious meals to families",
                             "description": "Providing nutritious meals and fighting hunger among children and families."
                         },
@@ -299,7 +300,7 @@
                             "id": "health",
                             "category": "Health",
                             "title": "Every Life Matters, Every Child Deserves Care",
-                            "image": "/other/health-outreach.webp",
+                            "image": "/other/health-outreach-kenya.webp",
                             "alt": "A community member receiving a blood pressure screening",
                             "description": "Improving community well-being through preventive healthcare and essential support."
                         },
@@ -307,7 +308,7 @@
                             "id": "education",
                             "category": "Education",
                             "title": "Empowering Children Through Education",
-                            "image": "/other/classroom-learning.webp",
+                            "image": "/other/classroom-learning-philippines.webp",
                             "alt": "Children learning together in a community classroom",
                             "description": "Creating brighter futures through quality education and learning opportunities."
                         }
@@ -344,12 +345,12 @@
                     "subtitle": "Our Testimonials",
                     "title": "Kind Words From",
                     "highlight": "Our Community",
-                    "description": "Discover the stories of compassion, hope and positive change shared by our volunteers, supporters and community members.",
+                    "description": "Discover the stories of compassion, hope and positive change shared by our volunteers, supporters and community members. Profile portraits are illustrative.",
                     "photo": {
                         "id": "community",
                         "title": "Together We Make a Difference",
-                        "image": "/other/community-volunteers.webp",
-                        "alt": "Volunteers working together to support local communities",
+                        "image": "/other/testimonial-gathering-brazil.webp",
+                        "alt": "Illustrative scene of volunteers and neighbors chatting at a community event in Brazil",
                         "description": "Bringing people together to create meaningful and lasting change."
                     },
                     "settings": {
@@ -363,7 +364,7 @@
                             "id": "t1",
                             "name": "Priya Sharma",
                             "designation": "Community Volunteer",
-                            "image": "/other/profile-4.jpg",
+                            "image": "/other/testimonial-avatar-mexico.webp",
                             "rating": 5,
                             "description": "Being part of this organization has been a truly rewarding experience. Their dedication to supporting children and vulnerable families is inspiring. Every initiative reflects genuine compassion and a commitment to creating a brighter future."
                         },
@@ -371,7 +372,7 @@
                             "id": "t2",
                             "name": "Rahul Verma",
                             "designation": "Regular Donor",
-                            "image": "/other/profile-2.jpg",
+                            "image": "/other/testimonial-avatar-kenya.webp",
                             "rating": 5,
                             "description": "What I appreciate most is their commitment to transparency and meaningful impact. Knowing that my contributions help provide education, healthcare and nutritious meals gives me a wonderful sense of purpose."
                         },
@@ -379,7 +380,7 @@
                             "id": "t3",
                             "name": "Anjali Singh",
                             "designation": "Social Worker",
-                            "image": "/other/profile-1.jpg",
+                            "image": "/other/testimonial-avatar-brazil.webp",
                             "rating": 5,
                             "description": "The team works with incredible dedication and kindness. Their community programs bring hope to families and create opportunities for children to learn, grow and build a better future."
                         },
@@ -387,7 +388,7 @@
                             "id": "t4",
                             "name": "Amit Kumar",
                             "designation": "Community Partner",
-                            "image": "/other/profile-3.jpg",
+                            "image": "/other/testimonial-avatar-jordan.webp",
                             "rating": 5,
                             "description": "Working alongside this foundation has shown me the power of collective action. Their thoughtful approach to community development makes every initiative meaningful, sustainable and focused on people's real needs."
                         },
@@ -395,7 +396,7 @@
                             "id": "t5",
                             "name": "Neha Gupta",
                             "designation": "Education Volunteer",
-                           "image": "/other/profile-5.jpg",
+                           "image": "/other/testimonial-avatar-philippines.webp",
                             "rating": 5,
                             "description": "Seeing children smile, learn and gain confidence is an unforgettable experience. This organization creates meaningful opportunities for volunteers to contribute their time and skills towards a better tomorrow."
                         }

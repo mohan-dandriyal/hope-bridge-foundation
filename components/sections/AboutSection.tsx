@@ -20,7 +20,7 @@ export default function AboutSection() {
           <div className="relative mx-auto aspect-[4/3] w-[90%] max-w-md overflow-hidden rounded-3xl bg-hope-surface sm:aspect-[16/9] lg:aspect-[5/6]">
             <Image
               src={about.imageMain}
-              alt="Illustration of volunteers preparing grocery bags"
+              alt={about.imageMainAlt}
               fill
               sizes="(min-width: 540px) 448px, 90vw"
               className="object-cover"
