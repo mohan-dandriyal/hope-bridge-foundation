@@ -1,13 +1,13 @@
 {
     "common": {
         "globalUI": {
-            "loadingText": "Loading HopeBridge Foundation",
+            "loadingText": "Loading WedBliss Foundation",
             "notFoundText": "Page not found"
         },
         "Footer": {
-            "brandTitle": "HopeBridge Foundation",
-            "logo": "/main logo/logo.png",
-            "logoAlt": "HopeBridge Foundation Logo",
+            "brandTitle": "WedBliss Foundation",
+            "logo": "/main logo/logo-1.png",
+            "logoAlt": "WedBliss Foundation Logo",
             "backgroundImage": "/other/community-volunteers-brazil.webp",
             "description": "Together, we bring hope, education, healthcare and essential support to communities in need, creating a brighter and more compassionate future.",
             "quickLinksTitle": "Quick Links",
@@ -100,7 +100,7 @@
                     "url": "www.youtube.com"
                 }
             ],
-            "copyright": "HopeBridge Foundation. All Rights Reserved. Powered by Lestow.",
+            "copyright": "WedBliss Foundation. All Rights Reserved. Powered by Lestow.",
             "scrollTop": {
                 "label": "Back to Top",
                 "icon": "arrow-up"
@@ -108,13 +108,13 @@
         }
     },
     "categories": {
-        "HopeBridge": {
+        "WedBliss": {
             "sections": {
                 "Header": {
                     "variants": {
-                        "HopeBridgeHeader": {
+                        "WedBlissHeader": {
                             "logo": "/main logo/logo.png",
-                            "brandName": "HopeBridge",
+                            "brandName": "WedBliss",
                             "brandSuffix": "Foundation",
                             "navLinks": [
                                 {
@@ -162,7 +162,7 @@
                 },
                 "Hero": {
                     "variants": {
-                        "HopeBridgeHero": {
+                        "WedBlissHero": {
                             "subtitle": "Every act of kindness matters",
                             "title1": "GIVE HELP.",
                             "title2": "BUILD HOPE.",
@@ -227,7 +227,7 @@
                 },
                 "AboutUs": {
                     "variants": {
-                        "HopeBridgeAbout": {
+                        "WedBlissAbout": {
                             "subtitle": "About",
                             "title1": "Practical help.",
                             "title2": "Lasting hope.",

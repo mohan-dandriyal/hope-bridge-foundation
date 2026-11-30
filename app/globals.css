@@ -16,7 +16,14 @@ body {
 }
 
 html {
-  scroll-padding-top: calc(4rem + 1px);
+  --header-row-height: 4.5rem;
+  scroll-padding-top: calc(var(--header-row-height) + 1px);
+}
+
+@media (width >= 40rem) {
+  html {
+    --header-row-height: 5rem;
+  }
 }
 
 @media (width < 64rem) {

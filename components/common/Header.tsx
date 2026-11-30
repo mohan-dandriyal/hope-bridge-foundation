@@ -58,23 +58,16 @@ export default function Header({ data }: { data: headerDataType }) {
   return (
     <header ref={headerRef} className="sticky top-0 z-50 border-b border-hope-green/10 bg-[#f8f7f3] text-hope-ink">
       <Container>
-        <div className="relative grid min-h-16 grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-2 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-x-5">
-          <a href="#home" className="flex w-fit items-center gap-1.5 sm:gap-3" onClick={() => setMenuOpen(false)}>
-            <span className="relative block h-10 w-11 shrink-0 overflow-hidden sm:h-12 sm:w-[54px]">
-              <Image
-                src={data.logo}
-                alt=""
-                width={2172}
-                height={724}
-                sizes="(min-width: 640px) 195px, 160px"
-                className="absolute -top-1.5 -left-3 h-auto w-40 max-w-none sm:-top-2 sm:-left-[15px] sm:w-[195px]"
-              />
-            </span>
-            <span className="text-base leading-none font-extrabold tracking-[-0.045em] sm:text-xl">
-              {data.brandName}
-              <br />
-              {data.brandSuffix}
-            </span>
+        <div className="relative grid min-h-(--header-row-height) grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-2 lg:grid-cols-[auto_minmax(0,1fr)_auto] lg:gap-x-5">
+          <a href="#home" className="block w-[190px] max-w-full sm:w-[220px]" onClick={() => setMenuOpen(false)}>
+            <Image
+              src={data.logo}
+              alt={`${data.brandName} ${data.brandSuffix}`}
+              width={2172}
+              height={724}
+              sizes="(min-width: 640px) 220px, 190px"
+              className="h-auto w-full"
+            />
           </a>
 
           <button
@@ -92,7 +85,7 @@ export default function Header({ data }: { data: headerDataType }) {
           <nav
             id="header-navigation"
             aria-label="Main navigation"
-            className={`${menuOpen ? "visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"} absolute inset-x-0 top-full max-h-[calc(100dvh-4rem-1px)] overflow-y-auto overscroll-contain rounded-b-xl border border-hope-green/10 bg-[#f8f7f3] px-3 py-2 shadow-md motion-safe:transition-[visibility,opacity,translate] motion-safe:duration-200 motion-safe:ease-out lg:pointer-events-auto lg:visible lg:static lg:order-2 lg:max-h-none lg:translate-y-0 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:opacity-100 lg:shadow-none lg:transition-none`}
+            className={`${menuOpen ? "visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"} absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-row-height)-1px)] overflow-y-auto overscroll-contain rounded-b-xl border border-hope-green/10 bg-[#f8f7f3] px-3 py-2 shadow-md motion-safe:transition-[visibility,opacity,translate] motion-safe:duration-200 motion-safe:ease-out lg:pointer-events-auto lg:visible lg:static lg:order-2 lg:max-h-none lg:translate-y-0 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:opacity-100 lg:shadow-none lg:transition-none`}
           >
             <ul className="flex flex-col lg:flex-row lg:items-center lg:justify-center lg:gap-[clamp(0.65rem,1.6vw,1.5rem)]">
               {data.navLinks.map(({ id, label, url }) => (

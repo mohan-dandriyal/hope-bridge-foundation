@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+
+import { HeaderData } from "@/types/template.type";
+
+export const metadata: Metadata = {
+  title: HeaderData.brandName,
+};
 
 const playfair = Playfair_Display({
   subsets: ["latin"],

@@ -2,14 +2,14 @@
 
 import data from "@/data/template.json"
 
-const templateData = data.categories.HopeBridge.sections;
+const templateData = data.categories.WedBliss.sections;
 
-export const HeaderData = templateData.Header.variants.HopeBridgeHeader;
+export const HeaderData = templateData.Header.variants.WedBlissHeader;
 export const FooterData = data.common.Footer;
 export type FooterDataType = typeof FooterData;
 
-export const HeroData = templateData.Hero.variants.HopeBridgeHero;
-export const AboutData = templateData.AboutUs.variants.HopeBridgeAbout;
+export const HeroData = templateData.Hero.variants.WedBlissHero;
+export const AboutData = templateData.AboutUs.variants.WedBlissAbout;
 export const ServicesData = templateData.Services;
 export const WhatWeDoData = templateData.WhatWeDo;
 export const GalleryData = templateData.Gallery;
