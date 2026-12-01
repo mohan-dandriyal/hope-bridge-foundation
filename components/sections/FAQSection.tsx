@@ -80,7 +80,7 @@ export default function FAQSection() {
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="mx-auto mb-10 max-w-[750px]
+          className="mx-auto mb-10 max-w-[950px]
           text-center lg:mb-14"
         >
           <motion.div variants={itemVariants}>

@@ -30,7 +30,7 @@ export default function SectionHeader({
         {highlight && <> <span className="text-hope-green">{highlight}</span></>}
       </Heading>
       {description && (
-        <p className={`mt-4 max-w-xl text-sm leading-relaxed text-hope-muted sm:text-base ${centered ? "mx-auto" : ""}`}>
+        <p className={`mt-4 max-w-3xl text-sm leading-relaxed text-hope-muted sm:text-base ${centered ? "mx-auto" : ""}`}>
           {description}
         </p>
       )}

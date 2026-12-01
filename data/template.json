@@ -79,28 +79,28 @@
                     "id": "facebook",
                     "label": "Facebook",
                     "icon": "FaFacebookF",
-                    "url": "www.facebook.com"
+                    "url": "https://www.facebook.com"
                 },
                 {
                     "id": "instagram",
                     "label": "Instagram",
                     "icon": "FaInstagram",
-                    "url": "www.instagram.com"
+                    "url": "https://www.instagram.com"
                 },
                 {
                     "id": "linkedin",
                     "label": "LinkedIn",
                     "icon": "FaLinkedinIn",
-                    "url": "www.linkedin.com"
+                    "url": "https://www.linkedin.com"
                 },
                 {
                     "id": "youtube",
                     "label": "YouTube",
                     "icon": "FaYoutube",
-                    "url": "www.youtube.com"
+                    "url": "https://www.youtube.com"
                 }
             ],
-            "copyright": "WedBliss Foundation. All Rights Reserved. Powered by Lestow.",
+            "copyright": "2026 WedBliss Foundation. All Rights Reserved. Powered by Lestow.",
             "scrollTop": {
                 "label": "Back to Top",
                 "icon": "arrow-up"
@@ -155,7 +155,7 @@
                             ],
                             "donateButton": {
                                 "text": "Donate Now",
-                                "url": "#contact"
+                                "url": "#"
                             }
                         }
                     }
@@ -170,7 +170,7 @@
                             "description": "We provide food, education, healthcare and hope to communities in need. Together, we can make a meaningful difference.",
                             "button": {
                                 "label": "Donate Now",
-                                "href": "#donate"
+                                "href": "#contact"
                             },
                             "settings": {
                                 "speed": 4500,

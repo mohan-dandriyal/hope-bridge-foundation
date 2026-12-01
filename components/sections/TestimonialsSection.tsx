@@ -101,7 +101,7 @@ export default function TestimonialsSection() {
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="mx-auto mb-10 max-w-[750px]
+          className="mx-auto mb-10 max-w-[950px]
           text-center lg:mb-14"
         >
           <motion.div variants={itemVariants}>
@@ -442,7 +442,8 @@ export default function TestimonialsSection() {
                   className="flex h-12 w-12
                   cursor-pointer items-center
                   justify-center rounded-full
-                  bg-[#ffdf35] text-[#075e50]
+                  border border-[#075e50]
+                  text-[#075e50]
                   transition-colors duration-300
                   hover:bg-[#075e50]
                   hover:text-white"

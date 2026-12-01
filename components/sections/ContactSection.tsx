@@ -163,7 +163,7 @@ export default function ContactSection() {
           initial={reduceMotion ? false : "hidden"}
           whileInView="visible"
           viewport={{ once: true, amount: 0.2 }}
-          className="mx-auto mb-6 max-w-[850px]
+          className="mx-auto mb-6 max-w-[1050px]
           text-center sm:mb-8"
         >
           <motion.div variants={itemVariants}>

@@ -85,7 +85,7 @@ export default function Header({ data }: { data: headerDataType }) {
           <nav
             id="header-navigation"
             aria-label="Main navigation"
-            className={`${menuOpen ? "visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"} absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-row-height)-1px)] overflow-y-auto overscroll-contain rounded-b-xl border border-hope-green/10 bg-[#f8f7f3] px-3 py-2 shadow-md motion-safe:transition-[visibility,opacity,translate] motion-safe:duration-200 motion-safe:ease-out lg:pointer-events-auto lg:visible lg:static lg:order-2 lg:max-h-none lg:translate-y-0 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:opacity-100 lg:shadow-none lg:transition-none`}
+            className={`${menuOpen ? "visible translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-2 opacity-0"} absolute inset-x-0 top-full max-h-[calc(100dvh-var(--header-height))] overflow-y-auto overscroll-contain rounded-b-xl border border-hope-green/10 bg-[#f8f7f3] px-3 py-2 shadow-md motion-safe:transition-[visibility,opacity,translate] motion-safe:duration-200 motion-safe:ease-out lg:pointer-events-auto lg:visible lg:static lg:order-2 lg:max-h-none lg:translate-y-0 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0 lg:opacity-100 lg:shadow-none lg:transition-none`}
           >
             <ul className="flex flex-col lg:flex-row lg:items-center lg:justify-center lg:gap-[clamp(0.65rem,1.6vw,1.5rem)]">
               {data.navLinks.map(({ id, label, url }) => (
@@ -100,18 +100,29 @@ export default function Header({ data }: { data: headerDataType }) {
                   </a>
                 </li>
               ))}
-            </ul>
 
+              <li className="md:hidden ">
+                 <a
+            href={data.donateButton.url}
+            onClick={() => setMenuOpen(false)}
+            className="order-3 w-full inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-hope-yellow px-3 text-xs font-extrabold whitespace-nowrap text-hope-ink transition-colors hover:bg-[#f5cf21] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hope-green sm:px-5 sm:text-sm "
+          >
+            <Heart size={16} aria-hidden="true" className=" block" />
+            {data.donateButton.text}
+          </a>
+              </li>
+            </ul>
           </nav>
 
           <a
             href={data.donateButton.url}
             onClick={() => setMenuOpen(false)}
-            className="order-3 inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-hope-yellow px-3 text-xs font-extrabold whitespace-nowrap text-hope-ink transition-colors hover:bg-[#f5cf21] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hope-green sm:px-5 sm:text-sm"
+            className="order-3 sm:inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-hope-yellow px-3 text-xs font-extrabold whitespace-nowrap text-hope-ink transition-colors hover:bg-[#f5cf21] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-hope-green sm:px-5 sm:text-sm hidden"
           >
             <Heart size={16} aria-hidden="true" className="hidden sm:block" />
             {data.donateButton.text}
           </a>
+
         </div>
       </Container>
     </header>
